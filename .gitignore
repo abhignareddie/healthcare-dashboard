@@ -22,3 +22,8 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local scratch/test data
+jessica_full.json
+jessica_test.json
+scratch_check_data.cjs
